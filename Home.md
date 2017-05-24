@@ -1,1 +1,1 @@
-Using Natural Language Processing to identify Item, Subject, Quantity fields in a string 
+Using Natural Language Processing to identify Item, Subject, Quantity fields in a stationary list  
